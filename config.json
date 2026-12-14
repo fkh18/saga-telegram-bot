@@ -1,0 +1,14 @@
+{
+  "chats": {
+    "-5432914252": {
+      "debug_group": false,
+      "criteria": {
+        "category": "apartments",
+        "min_rooms": 2,
+        "rent_from": 0,
+        "rent_until": 1000,
+        "zipcode_whitelist": false
+      }
+    }
+  }
+}
